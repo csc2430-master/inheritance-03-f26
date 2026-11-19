@@ -1,0 +1,5 @@
+Run w/o virtual a vector of shape*
+Add virtual
+Use dynamic_cast
+Make shape abstract
+voilà
